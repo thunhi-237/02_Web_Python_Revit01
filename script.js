@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', function() {
             showNotification('Đang xử lý đăng ký...', 'info');
             
             // Mã chuyển khoản cố định
-            const paymentCode = 'PYTHONREVIT';
+            const paymentCode = 'TDH135';
             
             // Kiểm tra xem đã cấu hình EmailJS chưa
             const isEmailJSConfigured = typeof EMAILJS_CONFIG !== 'undefined' && 
